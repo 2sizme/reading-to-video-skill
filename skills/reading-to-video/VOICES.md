@@ -10,8 +10,8 @@
 | `af_bella` | Lively, engaging — great for storytelling & younger students |
 | `af_sarah` | Calm, steady — ideal for informative/science reading |
 | `af_nova` | Bright, modern — upbeat host or student character |
-| `af_sky` | Soft, gentle — bedtime/calm stories |
-| `af_nicole` | Smooth, intimate — quiet narration |
+| `af_sky` | Soft, gentle — calm stories |
+| `af_nicole` | Smooth, quiet — gentle narration |
 | `af_alloy` | Neutral, crisp — clear comprehension drills |
 | `af_aoede` | Melodic, expressive — literary passages |
 | `af_jessica` | Conversational — dialogue partner |
@@ -50,9 +50,8 @@
 | `bm_daniel` | Clear, neutral — academic / IELTS-style reading |
 | `bm_lewis` | Warm, steady — friendly British host |
 
-## Multi-Voice Casting Tips
+## Multi-Voice Casting Recipes
 
 - **Narrator + 2 characters (US):** `af_heart` (narrator) + `am_puck` (boy) + `af_nova` (girl)
 - **Narrator + 2 characters (UK):** `bm_george` (narrator) + `bf_lily` (student A) + `bm_daniel` (student B)
-- **Long non-fiction reading (avoid monotony):** Alternate section intros (`am_michael`) with main facts (`af_sarah`) and fun-fact callouts (`am_puck` or `bf_emma`).
-- **Voice blending:** `kokoro-onnx` also accepts blended styles if needed, or keep discrete IDs for consistent character recognition.
+- **Long non-fiction reading (prevent monotony):** Alternate section intros (`am_michael`), main explanation (`af_sarah`), and fun-fact callouts (`am_puck` or `bf_emma`).

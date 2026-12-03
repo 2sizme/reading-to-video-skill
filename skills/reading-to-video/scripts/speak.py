@@ -64,7 +64,6 @@ def chunk_text(text: str, max_chars: int = MAX_CHUNK_CHARS) -> list[str]:
     buf = ""
     for sent in sentences:
         if len(sent) > max_chars:
-            # Fall back to comma/clause splitting for very long run-on sentences.
             if buf:
                 chunks.append(buf)
                 buf = ""
@@ -166,6 +165,7 @@ def run_script_mode(kokoro: Kokoro, script_path: Path, out_dir: Path, default_vo
                 "start_sec": start_sec,
                 "end_sec": end_sec,
                 "duration_sec": round(dur, 3),
+                "pause_after_sec": round(pause if idx < len(raw) else 0.0, 3),
                 "text": text,
             }
         )
